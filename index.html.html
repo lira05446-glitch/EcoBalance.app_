@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>EcoBalance - Economía Familiar</title>
+<style>
+    body { font-family: Arial, sans-serif; background:#0d1117; color:#fff; margin:0; padding:0; text-align:center; }
+    header { background:#ffcc00; color:#000; padding:20px; font-size:28px; font-weight:bold; }
+    p { font-size:18px; margin:20px; }
+    button { background:#ffcc00; color:#000; border:none; padding:15px 25px; font-size:20px; border-radius:10px; cursor:pointer; }
+    section { padding:30px; }
+    .card { background:#161b22; width:85%; margin:auto; margin-top:25px; border-radius:10px; padding:20px; }
+</style>
+</head>
+<body>
+    <header>EcoBalance 💰 - Control de Economía Familiar</header>
+
+    <section>
+        <p>Bienvenido a tu plataforma para gestionar los gastos del hogar y mejorar la economía familiar.</p>
+        <button onclick="mostrarMenu()">Entrar a la App</button>
+    </section>
+
+    <div id="menu" style="display:none;">
+        <section class="card">
+            <h2>📊 Registro de Gastos</h2>
+            <p>Anota gastos diarios del hogar para llevar un control real de economía.</p>
+            <button onclick="alert('Función en desarrollo 🚧')">Registrar gasto</button>
+        </section>
+
+        <section class="card">
+            <h2>💡 Recomendaciones Inteligentes</h2>
+            <p>Consejos personalizados para ahorrar con base en tus ingresos.</p>
+            <button onclick="alert('Próximamente disponible 🔥')">Ver consejos</button>
+        </section>
+
+        <section class="card">
+            <h2>📁 Comparador Económico</h2>
+            <p>Compara economía de hogares con diferentes ingresos y analiza resultados.</p>
+            <button onclick="alert('Módulo en proceso 🛠️')">Comparar</button>
+        </section>
+    </div>
+
+<script>
+function mostrarMenu(){
+    document.getElementById('menu').style.display = 'block';
+}
+</script>
+
+</body>
+</html>
